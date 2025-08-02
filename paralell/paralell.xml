@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite thread-count="2" parallell="methods" name="Suite" >
+
+  <test thread-count="2" parallell="methods" name="Test">
+  
+    <classes>
+      <class name="practice.Paralleltestdemo"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
